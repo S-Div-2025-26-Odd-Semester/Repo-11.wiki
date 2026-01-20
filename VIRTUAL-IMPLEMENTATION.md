@@ -31,6 +31,10 @@
 <img width="431" height="387" alt="Screenshot 2026-01-19 195741" src="https://github.com/user-attachments/assets/9dfc28e6-92db-46e3-965c-24317ad1edec" />
 <img width="472" height="352" alt="Screenshot 2026-01-19 195826" src="https://github.com/user-attachments/assets/d40349b8-c341-4492-9d91-e908f2de77ac" />
 
+Final prototype 
+<img width="727" height="520" alt="Screenshot 2026-01-20 130844" src="https://github.com/user-attachments/assets/80dbb3ad-9f66-4df5-ba97-788a36740a8d" />
+
+
 
  Circuit Diagram
 <img width="739" height="625" alt="Screenshot 2026-01-20 123647" src="https://github.com/user-attachments/assets/44148a38-1633-4d59-bba3-7edf336f0951" />
