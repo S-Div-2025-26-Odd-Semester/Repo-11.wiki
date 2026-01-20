@@ -1,4 +1,10 @@
 2D Sketches of All parts
+![WhatsApp Image 2026-01-20 at 1 50 49 PM](https://github.com/user-attachments/assets/95c702e8-75a7-4955-b970-b29a73d9f6f3)
+
+![WhatsApp Image 2026-01-20 at 1 59 04 PM](https://github.com/user-attachments/assets/2688e485-319d-4e12-a9cb-9507b5d116a5)
+
+![WhatsApp Image 2026-01-20 at 2 01 23 PM](https://github.com/user-attachments/assets/e3db4609-8e6d-4c1c-a210-ce2705aefd73)
+
 
 
 
