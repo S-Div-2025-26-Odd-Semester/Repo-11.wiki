@@ -12,3 +12,12 @@ SELECTED DESIGN
 
  PRODUCT ARCHITECTURE
  FUNCTION CLUSTERING
+<img width="1536" height="1024" alt="ChatGPT Image Jan 20, 2026, 10_52_48 AM" src="https://github.com/user-attachments/assets/8afa1327-318c-43de-9cf9-24e0f3af64ec" />
+
+SUBSYSTEM LIST
+<img width="430" height="160" alt="Screenshot 2026-01-20 105558" src="https://github.com/user-attachments/assets/5a04ad2c-1221-4240-af50-efe1bd346b62" />
+
+INTERACTION BETWEEN SUBSYSTEMMS
+<img width="601" height="584" alt="Screenshot 2026-01-20 105618" src="https://github.com/user-attachments/assets/63a8a6c6-d247-410b-9300-90b583672498" />
+
+
